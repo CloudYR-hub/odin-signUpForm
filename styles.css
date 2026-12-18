@@ -1,0 +1,34 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+}
+.mainContent{
+    display:flex;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-left: 45px;
+    gap: 50px;
+}
+.sidebar{
+    width: 550px;
+    background-color: brown ;
+    height: 100vh
+}
+.form-left{
+    display:flex;
+    flex-direction: column;
+}
+.form-row{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+}
+form{
+    display:flex;
+    gap: 30px;
+}
+.bottom{
+    flex-grow: 1;
+}

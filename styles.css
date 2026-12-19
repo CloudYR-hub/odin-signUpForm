@@ -1,3 +1,7 @@
+@font-face {
+    font-family: norse;
+    src: url(./norse/Norse.otf);
+}
 body{
     margin: 0;
     padding: 0;
@@ -8,13 +12,16 @@ body{
     display:flex;
     flex-direction: column;
     margin-top: 100px;
-    margin-left: 45px;
-    gap: 50px;
+    margin-left: 15px;
+    gap: 30px;
+    flex-grow: 1;
 }
 .sidebar{
     width: 550px;
-    background-color: brown ;
-    height: 100vh
+    background-image: url(./halie-west-25xggax4bSA-unsplash.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100vh;
 }
 .form-left{
     display:flex;
@@ -31,4 +38,7 @@ form{
 }
 .bottom{
     flex-grow: 1;
+}
+p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
 }

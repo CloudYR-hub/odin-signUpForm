@@ -11,10 +11,10 @@ body{
 .mainContent{
     display:flex;
     flex-direction: column;
-    margin-top: 100px;
-    margin-left: 15px;
+    padding-top: 100px;
     gap: 30px;
     flex-grow: 2;
+    background-color: rgb(251, 249, 249);
 }
 .sidebar{
     width: 500px;
@@ -49,6 +49,10 @@ body{
     display:flex;
     flex-direction: column;
 }
+.form-right{
+    display:flex;
+    flex-direction: column;
+}
 .form-row{
     display: flex;
     flex-direction: column;
@@ -57,11 +61,28 @@ body{
 form{
     display:flex;
     gap: 30px;
-    
+}
+.form{
+    display:flex;
+    flex-direction: column;
+    background-color: white;
+    padding-left: 45px;
+    padding-bottom: 25px;
 }
 .bottom{
     flex-grow: 1;
+    padding-left: 45px;
 }
 p{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+.headerMessage{
+    width: 550px;
+}
+.headerMessage p{
+    font-size: 20px;
+    padding-left: 45px;
+}
+span{
+    font-style: italic;
 }

@@ -14,14 +14,36 @@ body{
     margin-top: 100px;
     margin-left: 15px;
     gap: 30px;
-    flex-grow: 1;
+    flex-grow: 2;
 }
 .sidebar{
-    width: 550px;
+    width: 500px;
     background-image: url(./halie-west-25xggax4bSA-unsplash.jpg);
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
     height: 100vh;
+    position: relative;
+    display:flex;
+    flex-direction: column;
+}
+.logo{
+   background: rgb(0, 0, 0, 0.4);
+   height: 100px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: absolute;
+   top: 130px;
+   width: 100%;
+}
+.logo p{
+    color: white;
+    font-family: norse;
+    font-size: 100px;
+    font-weight: bold;
+}
+.logo img{
+    height: 100%;
 }
 .form-left{
     display:flex;
@@ -35,6 +57,7 @@ body{
 form{
     display:flex;
     gap: 30px;
+    
 }
 .bottom{
     flex-grow: 1;
